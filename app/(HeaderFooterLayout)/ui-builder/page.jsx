@@ -2,6 +2,7 @@ import UiBuilder from "@/components/UiBuilderComponents/UiBuilder";
 import { getContainerData, getUserProfile } from "@/lib/api/api";
 import { fillContainerWithFormData } from "@/lib/utils/container";
 
+export const dynamic = 'force-dynamic';
 
 export default async function UiBuilderPage({ searchParams }) {
   const container = await getContainerData("69987b423b795a63689fb75f");

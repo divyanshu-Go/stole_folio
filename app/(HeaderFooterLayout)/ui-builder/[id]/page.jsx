@@ -2,6 +2,7 @@
 import UIBuilder from '@/components/UiBuilderComponents/UiBuilder';
 import { getContainerData, getUserProfile } from '@/lib/api/api';
 
+export const dynamic = 'force-dynamic';
 
 // Server component that fetches data and renders portfolio
 export default async function PortfolioPageRoute({ params }) {

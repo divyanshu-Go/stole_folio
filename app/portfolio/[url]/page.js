@@ -1,6 +1,7 @@
 // app/portfolio/[url]/page.js
 import PortfolioPage from "@/components/PortfolioPage";
 import { getPortfolioById } from "@/lib/api/api";
+import Link from "next/link";
 
 export default async function DynamicPortfolioPage({ params }) {
   const { url } = await params;
@@ -15,14 +16,14 @@ export default async function DynamicPortfolioPage({ params }) {
             Portfolio Not Found
           </h2>
           <p className="text-gray-600 mb-6">
-            The portfolio you're looking for doesn't exist or has been removed.
+            The portfolio you&apos;re looking for doesn&apos;t exist or has been removed.
           </p>
-          <a
+          <Link
             href="/"
             className="inline-block px-6 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors"
           >
             Go Home
-          </a>
+          </Link>
         </div>
       </div>
     );

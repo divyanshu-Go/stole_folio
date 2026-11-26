@@ -32,7 +32,7 @@ const TextTab = ({ container, handleStyleChange, handleTextChange, handleSection
           placeholder="e.g., about, contact, hero..."
         />
         <p className="text-xs text-gray-500 mt-1">
-          Use this ID to scroll to this section (e.g., link to "#about")
+          Use this ID to scroll to this section (e.g., link to &quot;#about&quot;)
         </p>
       </div>
 

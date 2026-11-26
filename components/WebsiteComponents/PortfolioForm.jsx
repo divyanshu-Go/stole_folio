@@ -94,7 +94,7 @@ const PortfolioForm = () => {
         <div className="bg-neutral-300 shadow-box rounded-2xl p-8">
           <div className="text-center mb-10">
             <h1 className="text-2xl sm:text-3xl font-bold text-neutral-900 mb-3">
-              Let's Build Your Portfolio
+              Let&apos;s Build Your Portfolio
             </h1>
             <p className="text-sm text-neutral-700">
               Fill in your details to generate a professional portfolio.

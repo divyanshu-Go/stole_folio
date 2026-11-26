@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 
 // Reusable FlexDirectionToggle component with visual icons

@@ -37,7 +37,7 @@ const About = () => {
             <span className="font-bold text-neutral-900">Stole Folio</span> is your
             all-in-one portfolio builder. Drag, customize, publish — no design skills
             needed. We built it because great work deserves a great stage, and setting
-            one up shouldn't take days.
+            one up shouldn&apos;t take days.
           </p>
         </div>
       </div>
